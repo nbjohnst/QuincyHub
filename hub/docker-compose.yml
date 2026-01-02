@@ -1,0 +1,31 @@
+version: "3.9"
+
+services:
+  hub:
+    build: ./app_hub
+    container_name: quincy_hub
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/logs
+    networks:
+      - quincy_net
+
+  blob:
+    build: ./app_blob
+    container_name: quincy_blob
+    depends_on:
+      - hub
+    volumes:
+      - ./blob:/app/blob
+    working_dir: /app/blob
+    command: ["python3", "watcher.py"]
+    networks:
+      - quincy_net
+
+
+networks:
+  quincy_net:
+    driver: bridge
+
+

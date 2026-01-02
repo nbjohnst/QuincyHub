@@ -1,0 +1,18 @@
+{
+  "event_type": "blob_inference_exit",
+  "timestamp": "2025-12-12T00:00:00Z",
+  "blob_id": "blob_v0_cam1",
+  "csv_id": "Camera_1-4",
+  "metrics": {
+    "total_time_on_line": 12.34,
+    "stationary_time": 3.21,
+    "max_stationary_time": 8.90,
+    "was_stuck": false
+  },
+  "interval": {
+    "entry_time": "2025-12-12T00:00:00Z",
+    "exit_time": "2025-12-12T00:00:10Z"
+  },
+  "camera": "Camera_1",
+  "video_filename": "Blob1.mp4"
+}

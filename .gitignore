@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Docker / env
+.env
+*.env
+
+# Logs / runtime
+logs/
+states/
+inbox/
+outbox/
+
+# ML artifacts (do NOT commit)
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Archives
+*.zip
+*.tar
+*.tar.gz

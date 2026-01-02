@@ -1,0 +1,5 @@
+ID,Time_on_Line(s),Stuck
+1,12.5,False
+2,8.3,True
+3,15.0,False
+4,10.2,True
